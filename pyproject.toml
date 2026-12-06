@@ -8,6 +8,7 @@ readme = "README.md"
 [tool.poetry.dependencies]
 python = "^3.12"
 pandas = "^3.1.2"
+parsec = "^3.17"
 
 [build-system]
 requires = ["poetry-core"]
